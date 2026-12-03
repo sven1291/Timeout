@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 190" role="img" aria-labelledby="title desc">
+<title id="title">Timeout</title><desc id="desc">Kompasssymbol in Blau, Türkis und Gelb mit dem Schriftzug Timeout.</desc>
+<g transform="translate(12 5)">
+<circle cx="82" cy="82" r="65" fill="#fffefa" stroke="#082d4a" stroke-width="10"/>
+<circle cx="82" cy="82" r="52" fill="none" stroke="#12a9a9" stroke-width="5"/>
+<path d="M82 0 91 18 73 18Z M82 164 73 146 91 146Z M0 82 18 73 18 91Z M164 82 146 91 146 73Z" fill="#082d4a"/>
+<path d="M105 30 89 81 48 119 92 96 119 48 98 75Z" fill="#f7bd35"/>
+<path d="M58 132 74 83 116 45 78 68Z" fill="#12a9a9"/>
+<circle cx="82" cy="82" r="7" fill="#082d4a" stroke="#fffefa" stroke-width="3"/>
+<path d="M127 24 145 8 M143 48 165 40 M125 2 131 -17" stroke="#f7bd35" stroke-width="7" stroke-linecap="round"/>
+</g>
+<text x="198" y="94" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="67" letter-spacing="-4" fill="#082d4a">Time<tspan fill="#12a9a9">out</tspan></text>
+<text x="202" y="132" font-family="Arial,sans-serif" font-size="17" letter-spacing=".5" fill="#536b7b">Deine Freizeit. Neu geplant.</text>
+</svg>
